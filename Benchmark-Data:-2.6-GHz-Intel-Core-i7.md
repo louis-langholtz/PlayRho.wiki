@@ -1,3 +1,5 @@
+Data from running Benchmark application prior to commit [0599bd9](https://github.com/louis-langholtz/PlayRho/commit/0599bd94af33656a9af07f7393a34f88397c2c0a#diff-fa5aebaa583953177281a9822e1ea337):
+
 ```sh
 Run on (8 X 2600 MHz CPU s)
 2017-08-08 20:51:19
