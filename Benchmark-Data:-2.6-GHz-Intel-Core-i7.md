@@ -1,3 +1,79 @@
+## Data From Commits After [9d48f3d](https://github.com/louis-langholtz/PlayRho/commit/9d48f3dfaa46094169b8130e137084478a16b6c5)
+
+```sh
+Run on (8 X 2600 MHz CPU s)
+2017-10-03 11:55:01
+--------------------------------------------------------------------------
+Benchmark                                   Time           CPU Iterations
+--------------------------------------------------------------------------
+FloatAdd                                    2 ns          2 ns  327775202
+FloatMult                                   2 ns          2 ns  338419292
+FloatDiv                                    2 ns          2 ns  389256520
+FloatAlmostEqual1                           2 ns          2 ns  341158868
+FloatAlmostEqual2                           2 ns          2 ns  327148666
+DifferentSignsViaSignbit                    2 ns          2 ns  376534378
+DifferentSignsViaMultiplication             2 ns          2 ns  333703585
+FloatSqrt                                   2 ns          2 ns  370772531
+FloatSin                                    8 ns          8 ns  115403004
+FloatCos                                    6 ns          6 ns  114162698
+FloatSinCos                                 7 ns          7 ns   96168377
+FloatAtan2                                  7 ns          7 ns   95628415
+AABB                                        2 ns          2 ns  327607994
+DotProduct                                  2 ns          2 ns  327808972
+CrossProduct                                2 ns          2 ns  340012143
+LengthSquaredViaDotProduct                  2 ns          2 ns  387496056
+GetLengthSquared                            2 ns          2 ns  346714877
+GetLength                                   2 ns          2 ns  379294837
+hypot                                       4 ns          4 ns  169325070
+UnitVectorFromVector                        2 ns          2 ns  343576831
+UnitVectorFromVectorAndBack                 2 ns          2 ns  337958537
+UnitVecFromAngle                            8 ns          8 ns   83961042
+TwoRandValues                              13 ns         13 ns   51214141
+FloatAddTwoRand                            14 ns         14 ns   48963375
+FloatMultTwoRand                           14 ns         14 ns   49527367
+FloatDivTwoRand                            13 ns         13 ns   51881059
+FloatSqrtTwoRand                           14 ns         14 ns   49899844
+FloatSinTwoRand                            36 ns         36 ns   19809770
+FloatCosTwoRand                            35 ns         35 ns   20208611
+FloatAtan2TwoRand                          28 ns         28 ns   25143317
+ThreeRandValues                            19 ns         19 ns   35288661
+FloatAlmostEqualThreeRand1                 21 ns         21 ns   31910868
+DoubleAddTwoRand                           13 ns         13 ns   52865698
+DoubleMultTwoRand                          13 ns         13 ns   52251284
+DoubleDivTwoRand                           16 ns         16 ns   43663219
+DoubleSqrtTwoRand                          16 ns         16 ns   41954102
+DoubleSinTwoRand                           45 ns         45 ns   15446196
+DoubleCosTwoRand                           43 ns         43 ns   16207606
+DoubleAtan2TwoRand                         60 ns         60 ns   11787290
+LengthSquaredViaDotProductTwoRand          13 ns         13 ns   53052006
+GetLengthSquaredTwoRand                    13 ns         13 ns   51262898
+GetLengthTwoRand                           13 ns         13 ns   51666617
+hypotTwoRand                               14 ns         14 ns   49736044
+UnitVectorFromVectorTwoRand                18 ns         18 ns   38235696
+UnitVectorFromVectorAndBackTwoRand         18 ns         18 ns   38634118
+FourRandValues                             26 ns         26 ns   27281833
+DotProductFourRand                         26 ns         26 ns   27315687
+CrossProductFourRand                       26 ns         26 ns   26726228
+ConstructAndAssignVC                       31 ns         31 ns   22571544
+SolveVC                                    41 ns         41 ns   16757918
+MaxSepBetweenAbsRectangles                 60 ns         60 ns   12110098
+MaxSepBetweenRel4x4                        84 ns         84 ns    8041356
+MaxSepBetweenRel2_4x4                      87 ns         87 ns    8324414
+MaxSepBetweenRelRectanglesNoStop           92 ns         92 ns    7739425
+MaxSepBetweenRelRectangles2NoStop          92 ns         92 ns    7472645
+MaxSepBetweenRelRectangles                 97 ns         97 ns    7165377
+MaxSepBetweenRelRectangles2                96 ns         96 ns    6513931
+ManifoldForTwoSquares1                    137 ns        137 ns    5268744
+ManifoldForTwoSquares2                    129 ns        129 ns    5546971
+malloc_free_random_size                   242 ns        242 ns    3069435
+random_malloc_free_100                  56161 ns      56158 ns      12456
+TumblerAdd100Squares200Steps         42207550 ns   42180875 ns         16
+TilesComesToRest12                   49431563 ns   49427308 ns         13
+TilesComesToRest20                  344701073 ns  344699500 ns          2
+TilesComesToRest36                 4127377348 ns 4126757000 ns          1
+Program ended with exit code: 0
+```
+
 ## Data from commit(s) after [31c0890](https://github.com/louis-langholtz/PlayRho/commit/31c089064fd858e38ed854bb398abc213b250008):
 
 ```sh
@@ -72,7 +148,7 @@ TilesComesToRest36                 4167957522 ns 4164765000 ns          1
 Program ended with exit code: 0
 ```
 
-Data from around commit [0599bd9](https://github.com/louis-langholtz/PlayRho/commit/0599bd94af33656a9af07f7393a34f88397c2c0a#diff-fa5aebaa583953177281a9822e1ea337):
+## Data from around commit [0599bd9](https://github.com/louis-langholtz/PlayRho/commit/0599bd94af33656a9af07f7393a34f88397c2c0a#diff-fa5aebaa583953177281a9822e1ea337):
 
 ```sh
 Run on (8 X 2600 MHz CPU s)
