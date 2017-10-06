@@ -1,3 +1,91 @@
+## Data From Commit [9cb82a5](https://github.com/louis-langholtz/PlayRho/commit/9cb82a5bcdbfeac139016c0ff49fe52dca948193) Onward
+
+```sh
+Run on (8 X 2600 MHz CPU s)
+2017-10-06 10:55:54
+--------------------------------------------------------------------------
+Benchmark                                   Time           CPU Iterations
+--------------------------------------------------------------------------
+FloatAdd                                    2 ns          2 ns  327078349
+FloatMult                                   2 ns          2 ns  338966636
+FloatDiv                                    2 ns          2 ns  356350160
+FloatAlmostEqual1                           2 ns          2 ns  347341104
+FloatAlmostEqual2                           2 ns          2 ns  331114864
+DifferentSignsViaSignbit                    2 ns          2 ns  366114531
+DifferentSignsViaMultiplication             2 ns          2 ns  342141021
+FloatPositiveDivTrunc                       3 ns          3 ns  271865776
+FloatPositiveDivModf                        4 ns          4 ns  174288033
+FloatPositiveFmod                           7 ns          7 ns  107866554
+FloatSqrt                                   2 ns          2 ns  348974016
+FloatSin                                    8 ns          8 ns   93304720
+FloatCos                                    6 ns          6 ns  114731528
+FloatSinCos                                 7 ns          7 ns  106943702
+FloatAtan2                                  7 ns          7 ns   93400582
+AABB                                        2 ns          2 ns  342759212
+DotProduct                                  2 ns          2 ns  355351595
+CrossProduct                                2 ns          2 ns  373612297
+LengthSquaredViaDotProduct                  2 ns          2 ns  345004337
+GetLengthSquared                            2 ns          2 ns  365437925
+GetLength                                   2 ns          2 ns  345791715
+hypot                                       4 ns          4 ns  172946263
+UnitVectorFromVector                        2 ns          2 ns  340183991
+UnitVectorFromVectorAndBack                 2 ns          2 ns  344381417
+UnitVecFromAngle                            8 ns          8 ns   85136401
+TwoRandValues                              13 ns         13 ns   54497186
+FloatAddTwoRand                            13 ns         13 ns   53383768
+FloatMultTwoRand                           13 ns         13 ns   53092647
+FloatDivTwoRand                            13 ns         13 ns   53561864
+FloatSqrtTwoRand                           14 ns         14 ns   52119786
+FloatSinTwoRand                            34 ns         34 ns   20443328
+FloatCosTwoRand                            34 ns         34 ns   20151192
+FloatAtan2TwoRand                          27 ns         27 ns   25378686
+ThreeRandValues                            19 ns         19 ns   35886946
+FloatAlmostEqualThreeRand1                 21 ns         21 ns   33355729
+DoubleAddTwoRand                           13 ns         13 ns   49690499
+DoubleMultTwoRand                          13 ns         13 ns   51431258
+DoubleDivTwoRand                           16 ns         16 ns   43607458
+DoubleSqrtTwoRand                          16 ns         16 ns   42215977
+DoubleSinTwoRand                           43 ns         43 ns   16010210
+DoubleCosTwoRand                           43 ns         43 ns   16229099
+DoubleAtan2TwoRand                         60 ns         60 ns   11848141
+LengthSquaredViaDotProductTwoRand          13 ns         13 ns   53577442
+GetLengthSquaredTwoRand                    13 ns         13 ns   52739834
+GetLengthTwoRand                           13 ns         13 ns   53785335
+hypotTwoRand                               14 ns         14 ns   50245485
+UnitVectorFromVectorTwoRand                18 ns         18 ns   37860759
+UnitVectorFromVectorAndBackTwoRand         17 ns         17 ns   39193948
+FourRandValues                             25 ns         25 ns   27369837
+DotProductFourRand                         26 ns         26 ns   26983270
+CrossProductFourRand                       27 ns         27 ns   24968433
+ConstructAndAssignVC                       31 ns         31 ns   22246093
+SolveVC                                    41 ns         41 ns   16855042
+DefaultWorldStep                           52 ns         52 ns   13615234
+MaxSepBetweenAbsRectangles                 58 ns         58 ns   12027698
+MaxSepBetweenRel4x4                        85 ns         85 ns    8312947
+MaxSepBetweenRel2_4x4                      85 ns         85 ns    8365601
+MaxSepBetweenRelRectanglesNoStop           92 ns         92 ns    7409681
+MaxSepBetweenRelRectangles2NoStop          92 ns         92 ns    7181034
+MaxSepBetweenRelRectangles                 96 ns         96 ns    7327848
+MaxSepBetweenRelRectangles2                96 ns         96 ns    7373621
+ManifoldForTwoSquares1                    130 ns        130 ns    5288807
+ManifoldForTwoSquares2                    130 ns        130 ns    4988420
+malloc_free_random_size                   226 ns        226 ns    2999991
+random_malloc_free_100                  68614 ns      68594 ns      11846
+TumblerAdd100Squares200Steps         41726668 ns   41725529 ns         17
+AddPairStressTest/0                   2922759 ns    2922646 ns        237
+AddPairStressTest/10                  1315100 ns    1314162 ns        537
+AddPairStressTest/15                  1464151 ns    1464025 ns        473
+AddPairStressTest/16                 21479481 ns   21477125 ns         32
+AddPairStressTest/17                 45215525 ns   45215750 ns         16
+AddPairStressTest/18                 74331938 ns   74332143 ns          7
+AddPairStressTest/19                 25070886 ns   25070143 ns         28
+AddPairStressTest/20                 20248769 ns   20248000 ns         34
+AddPairStressTest/30                  6922205 ns    6921480 ns        102
+TilesComesToRest12                   49319442 ns   49302077 ns         13
+TilesComesToRest20                  343918694 ns  343914000 ns          2
+TilesComesToRest36                 4089570599 ns 4089158000 ns          1
+```
+
 ## Data From Commits After [9d48f3d](https://github.com/louis-langholtz/PlayRho/commit/9d48f3dfaa46094169b8130e137084478a16b6c5)
 
 ```sh
