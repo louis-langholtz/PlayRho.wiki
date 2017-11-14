@@ -1,3 +1,89 @@
+## Data since update to Benchmark code (to do 1000 ops per loop etc to increase Time and comparative sensitivity):
+
+```sh
+Run on (8 X 2600 MHz CPU s)
+2017-11-13 20:46:45
+-------------------------------------------------------------------------
+Benchmark                                  Time           CPU Iterations
+-------------------------------------------------------------------------
+FloatAdd/1000                            600 ns        600 ns    1126307
+FloatMul/1000                            592 ns        592 ns    1147673
+FloatDiv/1000                           1986 ns       1986 ns     343762
+FloatSqrt/1000                          2041 ns       2040 ns     351936
+FloatSin/1000                           6694 ns       6692 ns     105891
+FloatCos/1000                           7109 ns       7106 ns      91285
+FloatSinCos/1000                        6986 ns       6978 ns     100611
+FloatAtan2/1000                         6925 ns       6921 ns     100892
+FloatHypot/1000                         3996 ns       3995 ns     175358
+DoubleAdd/1000                           575 ns        575 ns    1159401
+DoubleMul/1000                           593 ns        593 ns    1209169
+DoubleDiv/1000                          4020 ns       4020 ns     175157
+DoubleSqrt/1000                         4004 ns       4003 ns     174910
+DoubleSin/1000                         11454 ns      11448 ns      59521
+DoubleCos/1000                         11833 ns      11832 ns      57608
+DoubleSinCos/1000                      12848 ns      12848 ns      52811
+DoubleAtan2/1000                       25093 ns      25088 ns      27938
+DoubleHypot/1000                        4868 ns       4867 ns     144953
+AlmostEqual1/1000                       3119 ns       3117 ns     222026
+AlmostEqual2/1000                       1249 ns       1249 ns     552827
+DiffSignsViaSignbit/1000                 897 ns        896 ns     805227
+DiffSignsViaMul/1000                     868 ns        868 ns     819864
+ModuloViaTrunc/1000                     1991 ns       1991 ns     331658
+ModuloViaFmod/1000                      6533 ns       6532 ns     108726
+DotProduct/1000                         1036 ns       1032 ns     663262
+CrossProduct/1000                        955 ns        948 ns     773917
+LengthSquaredViaDotProduct/1000          942 ns        935 ns     690397
+GetLengthSquared/1000                    634 ns        632 ns    1112825
+GetLength/1000                          2065 ns       2063 ns     316267
+UnitVectorFromVector/1000               4580 ns       4579 ns     152839
+UnitVectorFromVectorAndBack/1000        4540 ns       4537 ns     155200
+UnitVecFromAngle/1000                   7351 ns       7344 ns      93266
+AABB2D/1000                             6301 ns       6300 ns     109764
+ConstructAndAssignVC                      26 ns         26 ns   26268585
+SolveVC                                   60 ns         60 ns   12005008
+MaxSepBetweenAbsRectangles                77 ns         77 ns    8871203
+MaxSepBetweenRel4x4                       86 ns         86 ns    8293249
+MaxSepBetweenRel2_4x4                     87 ns         87 ns    8216059
+MaxSepBetweenRelRectanglesNoStop          98 ns         98 ns    7201720
+MaxSepBetweenRelRectangles2NoStop        100 ns        100 ns    6962542
+MaxSepBetweenRelRectangles               102 ns        102 ns    6847975
+MaxSepBetweenRelRectangles2              102 ns        102 ns    6785247
+ManifoldForTwoSquares1                   143 ns        143 ns    4798070
+ManifoldForTwoSquares2                   145 ns        145 ns    4766769
+AsyncFutureDeferred                      274 ns        274 ns    2564920
+AsyncFutureAsync                       21610 ns      19293 ns      36708
+ThreadCreateAndDestroy                 24111 ns      18605 ns      37631
+MultiThreadQD                          13942 ns       7346 ns      98785
+WorldStep                                 67 ns         66 ns   10270706
+WorldStepWithStatsStatic/0                79 ns         79 ns    9132420
+WorldStepWithStatsStatic/1                82 ns         82 ns    8655118
+WorldStepWithStatsStatic/10              111 ns        111 ns    6095384
+WorldStepWithStatsStatic/100             339 ns        339 ns    1992179
+WorldStepWithStatsStatic/1000           5643 ns       5643 ns     114533
+WorldStepWithStatsStatic/10000         90150 ns      90142 ns       7774
+DropDisks/0                               65 ns         65 ns   10901559
+DropDisks/1                              966 ns        966 ns     785334
+DropDisks/10                            9024 ns       9024 ns      74243
+DropDisks/100                          93724 ns      93722 ns       7073
+DropDisks/1000                        982572 ns     982564 ns        707
+DropDisks/10000                     10322862 ns   10322389 ns         72
+TumblerAdd100SquaresPlus100Steps    46438637 ns   46422733 ns         15
+TumblerAdd200SquaresPlus200Steps   207257355 ns  207238000 ns          3
+AddPairStressTest400/0               2929408 ns    2926643 ns        241
+AddPairStressTest400/10              1311338 ns    1310838 ns        524
+AddPairStressTest400/15              1424575 ns    1424359 ns        485
+AddPairStressTest400/16             19623392 ns   19617636 ns         33
+AddPairStressTest400/17             46306119 ns   46284333 ns         15
+AddPairStressTest400/18             73807674 ns   73802222 ns          9
+AddPairStressTest400/19             26703249 ns   26701962 ns         26
+AddPairStressTest400/20             21688294 ns   21677903 ns         31
+AddPairStressTest400/30              7171648 ns    7171011 ns         94
+TilesComesToRest/12                 62321783 ns   62318909 ns         11
+TilesComesToRest/20                368663703 ns  368614000 ns          2
+TilesComesToRest/36               4188827956 ns 4188309000 ns          1
+Program ended with exit code: 0
+```
+
 ## Data From Commit [9cb82a5](https://github.com/louis-langholtz/PlayRho/commit/9cb82a5bcdbfeac139016c0ff49fe52dca948193) Onward
 
 ```sh
