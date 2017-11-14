@@ -84,6 +84,12 @@ TilesComesToRest/36               4188827956 ns 4188309000 ns          1
 Program ended with exit code: 0
 ```
 
+This dump includes some new benchmarking I'm trying out: `AsyncFutureDeferred`, `AsyncFutureAsync`, `ThreadCreateAndDestroy`, and `MultiThreadQD`.
+
+Basically the output shows 13942 ns to be a minimum of delay incurred by synchronization via mutexes and condition variables. That's like the equivalent of over 6000 floating point divisions.
+
+Presumably spin locks would be faster but waiting threads would be spinning a significant portion of their time. That might well tank performance then in other ways. I'll be looking into it though.
+
 ## Data From Commit [9cb82a5](https://github.com/louis-langholtz/PlayRho/commit/9cb82a5bcdbfeac139016c0ff49fe52dca948193) Onward
 
 ```sh
