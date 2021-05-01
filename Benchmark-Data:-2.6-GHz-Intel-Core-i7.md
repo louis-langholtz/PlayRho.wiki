@@ -1,3 +1,139 @@
+## Data from commit 00991d1ec:
+
+Here's a run built with `BENCHMARK_BOX2D` defined using Box2D 2.4.1...
+
+```sh
+Run on (8 X 2600 MHz CPU s)
+2021-05-01 13:16:40
+---------------------------------------------------------------------------
+Benchmark                                    Time           CPU Iterations
+---------------------------------------------------------------------------
+FloatAdd/1000                              622 ns        618 ns     846013
+FloatMul/1000                              605 ns        603 ns    1147296
+FloatMulAdd/1000                           675 ns        672 ns    1009140
+FloatDiv/1000                             2085 ns       2065 ns     342662
+FloatSqrt/1000                            2107 ns       2093 ns     337717
+FloatSin/1000                             7742 ns       7677 ns      91734
+FloatCos/1000                             6939 ns       6926 ns      96887
+FloatSinCos/1000                          7016 ns       7012 ns     101935
+FloatAtan2/1000                           6966 ns       6962 ns      92395
+FloatHypot/1000                           3950 ns       3949 ns     172518
+FloatFma/1000                             3727 ns       3727 ns     184470
+DoubleAdd/1000                             586 ns        586 ns    1137176
+DoubleMul/1000                             587 ns        586 ns    1197892
+DoubleMulAdd/1000                          651 ns        650 ns    1066147
+DoubleDiv/1000                            4112 ns       4108 ns     171234
+DoubleSqrt/1000                           4010 ns       4010 ns     168225
+DoubleSin/1000                           11376 ns      11371 ns      59348
+DoubleCos/1000                           12258 ns      12256 ns      52740
+DoubleSinCos/1000                        13577 ns      13571 ns      50350
+DoubleAtan2/1000                         24229 ns      24225 ns      27788
+DoubleHypot/1000                          3990 ns       3990 ns     165380
+DoubleFma/1000                           15068 ns      15065 ns      45233
+AlmostEqual1/1000                         2285 ns       2285 ns     303074
+AlmostEqual2/1000                         1516 ns       1514 ns     471682
+AlmostEqual3/1000                         1350 ns       1346 ns     506120
+DiffSignsViaSignbit/1000                   668 ns        666 ns    1051809
+DiffSignsViaMul/1000                       937 ns        935 ns     808445
+ModuloViaTrunc/1000                       2161 ns       2158 ns     339550
+ModuloViaFmod/1000                        7952 ns       7930 ns      87637
+DotProduct/1000                            886 ns        886 ns     743779
+CrossProduct/1000                          871 ns        871 ns     777104
+LengthSquaredViaDotProduct/1000            690 ns        689 ns     975963
+GetMagnitudeSquared/1000                   719 ns        719 ns     967894
+GetMagnitude/1000                         2166 ns       2165 ns     322336
+GetUnitVec1/1000                          4404 ns       4394 ns     161637
+GetUnitVec2/1000                          4337 ns       4331 ns     163809
+UnitVectorFromVector/1000                 4401 ns       4399 ns     163214
+UnitVectorFromVectorAndBack/1000          4498 ns       4454 ns     157033
+UnitVecFromAngle/1000                     9785 ns       9768 ns      68713
+LessLength/1000                            695 ns        694 ns     951294
+LessFloat/1000                             701 ns        701 ns    1010860
+LessDouble/1000                            698 ns        697 ns     956480
+LessEqualLength/1000                       635 ns        634 ns    1054550
+LessEqualFloat/1000                        634 ns        634 ns    1046823
+LessEqualDouble/1000                       650 ns        650 ns    1018123
+LesserLength/1000                          590 ns        589 ns    1125764
+LesserFloat/1000                           625 ns        624 ns    1070189
+LesserDouble/1000                          637 ns        636 ns    1066699
+LesserEqualLength/1000                    1218 ns       1216 ns     559293
+LesserEqualFloat/1000                     1196 ns       1194 ns     549244
+LesserEqualDouble/1000                    1232 ns       1229 ns     589037
+MinLength/1000                            2785 ns       2784 ns     227730
+MinFloat/1000                             1349 ns       1348 ns     517778
+MinDouble/1000                            4459 ns       4457 ns     139351
+IntervalIsIntersecting/1000               2105 ns       2105 ns     325906
+LengthIntervalIsIntersecting/1000         2085 ns       2085 ns     313209
+AabbTestOverlap/1000                      4244 ns       4244 ns     160388
+AabbContains/1000                         3679 ns       3678 ns     190501
+AABB/1000                                 9957 ns       9955 ns      65454
+MaxSepBetweenRel4x4/10                     441 ns        441 ns    1669895
+MaxSepBetweenRel4x4/100                   4380 ns       4378 ns     166167
+MaxSepBetweenRel4x4/1000                 54811 ns      54773 ns      11786
+MaxSepBetweenRel4x4/10000               577634 ns     577412 ns       1074
+MaxSepBetweenRelSquaresNoStop/10           501 ns        501 ns    1367882
+MaxSepBetweenRelSquaresNoStop/100         5167 ns       5164 ns     121936
+MaxSepBetweenRelSquaresNoStop/1000       60220 ns      60196 ns      11319
+MaxSepBetweenRelSquaresNoStop/10000     680793 ns     679824 ns        991
+MaxSepBetweenRelSquares/10                 519 ns        519 ns    1312434
+MaxSepBetweenRelSquares/100               5421 ns       5418 ns     128163
+MaxSepBetweenRelSquares/1000             63116 ns      63090 ns       9704
+MaxSepBetweenRelSquares/10000           679235 ns     679021 ns        979
+ConstructAndAssignVC                        43 ns         43 ns   16457229
+SolveVC                                     45 ns         45 ns   15547920
+ManifoldForTwoSquares1                     141 ns        141 ns    4951405
+ManifoldForTwoSquares2                     130 ns        130 ns    5346042
+AsyncFutureDeferred                        279 ns        279 ns    2476228
+AsyncFutureAsync                         24145 ns      17427 ns      40174
+ThreadCreateAndDestroy                   27356 ns      18522 ns      37777
+MultiThreadQD                             8090 ns       4699 ns     155937
+MultiThreadQDE                            8775 ns       5088 ns     161510
+MultiThreadQDA                             149 ns        149 ns    4333453
+MultiThreadQDAQ                         206255 ns     206155 ns      10000
+WorldStep                                   82 ns         82 ns    7719623
+WorldStepWithStatsStatic/0                  95 ns         95 ns    7156147
+WorldStepWithStatsStatic/1                 104 ns        104 ns    6100324
+WorldStepWithStatsStatic/10                136 ns        136 ns    4745570
+WorldStepWithStatsStatic/100               508 ns        508 ns    1214729
+WorldStepWithStatsStatic/1000             5287 ns       5283 ns     119409
+WorldStepWithStatsStatic/10000           67756 ns      67689 ns       9307
+DropDisks/0                                 84 ns         84 ns    7815204
+DropDisks/1                                546 ns        546 ns    1183952
+DropDisks/10                              4642 ns       4641 ns     155124
+DropDisks/100                            62558 ns      62535 ns      10431
+DropDisks/1000                         3424994 ns    3424604 ns        207
+DropDisks/10000                      303666432 ns  303545500 ns          2
+TumblerAdd100SquaresPlus100Steps      33085123 ns   33083429 ns         21
+TumblerAdd200SquaresPlus200Steps     207538292 ns  207516667 ns          3
+AddPairStressTestPlayRho400/0          2308535 ns    2307908 ns        293
+AddPairStressTestPlayRho400/10          699213 ns     698823 ns        978
+AddPairStressTestPlayRho400/15          808748 ns     808394 ns        855
+AddPairStressTestPlayRho400/16         1326534 ns    1325817 ns        541
+AddPairStressTestPlayRho400/17         1117005 ns    1116516 ns        620
+AddPairStressTestPlayRho400/18         1120420 ns    1119748 ns        636
+AddPairStressTestPlayRho400/19         1112562 ns    1111968 ns        621
+AddPairStressTestPlayRho400/20         1103333 ns    1102857 ns        642
+AddPairStressTestPlayRho400/30         1037366 ns    1036777 ns        664
+AddPairStressTestBox2D400/0            1484612 ns    1484356 ns        450
+AddPairStressTestBox2D400/10            861231 ns     860852 ns        795
+AddPairStressTestBox2D400/15           1191020 ns    1190585 ns        590
+AddPairStressTestBox2D400/16          22549911 ns   22531419 ns         31
+AddPairStressTestBox2D400/17          60308063 ns   60299000 ns         10
+AddPairStressTestBox2D400/18         104630145 ns  104585667 ns          6
+AddPairStressTestBox2D400/19         100533778 ns  100503286 ns          7
+AddPairStressTestBox2D400/20          52011548 ns   52003667 ns         12
+AddPairStressTestBox2D400/30           5212398 ns    5210756 ns        135
+TilesRestPlayRho/12                   15177255 ns   15161409 ns         44
+TilesRestPlayRho/20                   55322913 ns   55291500 ns         12
+TilesRestPlayRho/36                  404504642 ns  404429000 ns          2
+TilesRestBox2D/12                     19082540 ns   19080417 ns         36
+TilesRestBox2D/20                    119508016 ns  119468167 ns          6
+TilesRestBox2D/36                   1370350860 ns 1369586000 ns          1
+Program ended with exit code: 0
+```
+
+Comparing PlayRho timing data to Box2D timing data looks surprising if not downright odd. Are tests like `AddPairStressTestPlayRho400` and `AddPairStressTestBox2D400` supposed to be comparable? I thought they were. The data however, at least for cases like `AddPairStressTestPlayRho400/18` compared to `AddPairStressTestBox2D400/18`, don't appear comparable at all when looking at times of 1,120,420 ns (for PlayRho) vs. 104,630,145 ns (for Box2D) - PlayRho appears to be 100 times faster. That'd be great news to me if so but I'm not ready to bet on that being a proper interpretation of these results.
+
 ## Data since update to Benchmark code (to do 1000 ops per loop etc to increase Time and comparative sensitivity):
 
 ```sh
