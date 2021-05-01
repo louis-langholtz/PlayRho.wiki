@@ -1,4 +1,4 @@
-## Data from commit 00991d1ec:
+## Data from commit [00991d1ec](https://github.com/louis-langholtz/PlayRho/commit/00991d1ecce7a8fcb8a39d8c87d0dac25f51c891):
 
 Here's a run built with `BENCHMARK_BOX2D` defined using Box2D 2.4.1...
 
