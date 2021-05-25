@@ -1,3 +1,155 @@
+## Data from commit `ef285b19a`:
+
+```sh
+Run on (8 X 2600 MHz CPU s)
+2021-05-25 11:57:31
+-----------------------------------------------------------------------------
+Benchmark                                      Time           CPU Iterations
+-----------------------------------------------------------------------------
+FloatAdd/1000                                601 ns        600 ns     966998
+FloatMul/1000                                618 ns        616 ns    1162694
+FloatMulAdd/1000                             669 ns        669 ns    1010043
+FloatDiv/1000                               2076 ns       2066 ns     339113
+FloatSqrt/1000                              3771 ns       3767 ns     182594
+FloatSin/1000                               6681 ns       6678 ns     108583
+FloatCos/1000                               6659 ns       6656 ns     100638
+FloatSinCos/1000                            6991 ns       6989 ns      89871
+FloatAtan2/1000                             6938 ns       6936 ns      95564
+FloatHypot/1000                             3972 ns       3972 ns     176172
+FloatFma/1000                               3802 ns       3799 ns     187797
+DoubleAdd/1000                               597 ns        597 ns    1198774
+DoubleMul/1000                               617 ns        617 ns    1047167
+DoubleMulAdd/1000                            653 ns        653 ns     983657
+DoubleDiv/1000                              3984 ns       3984 ns     169834
+DoubleSqrt/1000                             5736 ns       5733 ns     111764
+DoubleSin/1000                             11150 ns      11145 ns      58619
+DoubleCos/1000                             11808 ns      11808 ns      57905
+DoubleSinCos/1000                          13204 ns      13203 ns      50423
+DoubleAtan2/1000                           24784 ns      24761 ns      28545
+DoubleHypot/1000                            4150 ns       4148 ns     170216
+DoubleFma/1000                             15133 ns      15127 ns      44164
+AlmostEqual1/1000                           2239 ns       2238 ns     298702
+AlmostEqual2/1000                           1518 ns       1518 ns     467458
+AlmostEqual3/1000                           1289 ns       1289 ns     541603
+DiffSignsViaSignbit/1000                     649 ns        649 ns    1105269
+DiffSignsViaMul/1000                        1136 ns       1051 ns     735070
+ModuloViaTrunc/1000                         2092 ns       2091 ns     326923
+ModuloViaFmod/1000                          7719 ns       7712 ns      77910
+DotProduct/1000                              900 ns        900 ns     770221
+CrossProduct/1000                           1422 ns       1422 ns     463254
+LengthSquaredViaDotProduct/1000              691 ns        691 ns     965344
+GetMagnitudeSquared/1000                     692 ns        692 ns     952718
+GetMagnitude/1000                           2009 ns       2007 ns     322902
+GetUnitVec1/1000                            4265 ns       4264 ns     166011
+GetUnitVec2/1000                            4150 ns       4150 ns     169283
+UnitVectorFromVector/1000                   4293 ns       4292 ns     163087
+UnitVectorFromVectorAndBack/1000            4325 ns       4324 ns     163285
+UnitVecFromAngle/1000                       9032 ns       9032 ns      68184
+LessLength/1000                              880 ns        880 ns     809249
+LessFloat/1000                               868 ns        867 ns     784850
+LessDouble/1000                              861 ns        860 ns     803296
+LessEqualLength/1000                         622 ns        622 ns    1035794
+LessEqualFloat/1000                          631 ns        631 ns    1088528
+LessEqualDouble/1000                         637 ns        637 ns    1052062
+LesserLength/1000                            574 ns        573 ns    1153099
+LesserFloat/1000                             586 ns        586 ns    1193928
+LesserDouble/1000                            606 ns        606 ns    1168692
+LesserEqualLength/1000                      1425 ns       1425 ns     475754
+LesserEqualFloat/1000                       1417 ns       1417 ns     461045
+LesserEqualDouble/1000                      1432 ns       1432 ns     466390
+MinLength/1000                              1496 ns       1496 ns     441095
+MinFloat/1000                               1483 ns       1483 ns     467040
+MinDouble/1000                              3268 ns       3268 ns     210583
+IntervalIsIntersecting/1000                 2815 ns       2814 ns     227327
+LengthIntervalIsIntersecting/1000           2887 ns       2886 ns     233875
+AabbTestOverlap/1000                        5738 ns       5730 ns     105170
+AabbContains/1000                           5012 ns       5011 ns     137024
+AABB/1000                                  10437 ns      10437 ns      60966
+MaxSepBetweenRel4x4/10                       433 ns        433 ns    1625201
+MaxSepBetweenRel4x4/100                     4283 ns       4283 ns     158430
+MaxSepBetweenRel4x4/1000                   56669 ns      56650 ns      12007
+MaxSepBetweenRel4x4/10000                 614754 ns     614097 ns       1027
+MaxSepBetweenRelSquaresNoStop/10             495 ns        495 ns    1308607
+MaxSepBetweenRelSquaresNoStop/100           5125 ns       5122 ns     137274
+MaxSepBetweenRelSquaresNoStop/1000         61015 ns      60984 ns      10887
+MaxSepBetweenRelSquaresNoStop/10000       656750 ns     656552 ns       1010
+MaxSepBetweenRelSquares/10                   506 ns        506 ns    1329383
+MaxSepBetweenRelSquares/100                 5149 ns       5147 ns     133257
+MaxSepBetweenRelSquares/1000               62650 ns      62605 ns      10011
+MaxSepBetweenRelSquares/10000             684676 ns     684469 ns       1010
+ConstructAndAssignVC                          38 ns         38 ns   18151926
+SolveVC                                       43 ns         43 ns   16168821
+ManifoldForTwoSquares1                       141 ns        141 ns    4835891
+ManifoldForTwoSquares2                       136 ns        136 ns    4708858
+AsyncFutureDeferred                          279 ns        279 ns    2430513
+AsyncFutureAsync                           24201 ns      17601 ns      39889
+ThreadCreateAndDestroy                     28030 ns      19048 ns      35411
+MultiThreadQD                               8879 ns       5062 ns     154162
+MultiThreadQDE                             10372 ns       5971 ns     150675
+MultiThreadQDA                               184 ns        183 ns    3452460
+MultiThreadQDAQ                           576008 ns     575893 ns      10000
+WorldStepPlayRho                              74 ns         74 ns    8695544
+WorldStepBox2D                               404 ns        404 ns    1679547
+WorldStepWithStatsStaticPlayRho/0             82 ns         82 ns    8284612
+WorldStepWithStatsStaticPlayRho/1             91 ns         90 ns    7438895
+WorldStepWithStatsStaticPlayRho/10           136 ns        136 ns    5125014
+WorldStepWithStatsStaticPlayRho/100          500 ns        499 ns    1284899
+WorldStepWithStatsStaticPlayRho/1000        5157 ns       5155 ns     129649
+WorldStepWithStatsStaticPlayRho/10000      67606 ns      67591 ns       9848
+WorldStepWithStatsStaticBox2D/0              408 ns        408 ns    1689895
+WorldStepWithStatsStaticBox2D/1              419 ns        419 ns    1668637
+WorldStepWithStatsStaticBox2D/10             478 ns        477 ns    1500748
+WorldStepWithStatsStaticBox2D/100           1186 ns       1185 ns     578407
+WorldStepWithStatsStaticBox2D/1000         19578 ns      19577 ns      33135
+WorldStepWithStatsStaticBox2D/10000       329934 ns     329890 ns       2122
+DropDisksPlayRho/0                            71 ns         70 ns    9348041
+DropDisksPlayRho/1                           302 ns        302 ns    2297213
+DropDisksPlayRho/10                         2822 ns       2822 ns     238294
+DropDisksPlayRho/100                       34234 ns      34232 ns      19994
+DropDisksPlayRho/1000                     384976 ns     384971 ns       1811
+DropDisksPlayRho/10000                   3837606 ns    3837589 ns        180
+DropDisksBox2D/0                             414 ns        414 ns    1663063
+DropDisksBox2D/1                             816 ns        816 ns     864432
+DropDisksBox2D/10                           5823 ns       5821 ns     105382
+DropDisksBox2D/100                         77042 ns      77027 ns       9496
+DropDisksBox2D/1000                       874668 ns     874499 ns       1216
+DropDisksBox2D/10000                     6266863 ns    6264453 ns        139
+TumblerAdd100SquaresPlus100Steps        36296585 ns   36294737 ns         19
+TumblerAdd200SquaresPlus200Steps       163829359 ns  163817750 ns          4
+AddPairStressTestPlayRho400/0            2357887 ns    2357514 ns        284
+AddPairStressTestPlayRho400/10            711776 ns     711502 ns        973
+AddPairStressTestPlayRho400/15            834130 ns     833867 ns        844
+AddPairStressTestPlayRho400/16          14925682 ns   14924130 ns         46
+AddPairStressTestPlayRho400/17          31478258 ns   31453870 ns         23
+AddPairStressTestPlayRho400/18          48679814 ns   48679769 ns         13
+AddPairStressTestPlayRho400/19          19552737 ns   19551800 ns         35
+AddPairStressTestPlayRho400/20          13991285 ns   13991125 ns         48
+AddPairStressTestPlayRho400/30           4326233 ns    4325400 ns        160
+AddPairStressTestBox2D400/0              1460196 ns    1460134 ns        462
+AddPairStressTestBox2D400/10              844184 ns     843859 ns        838
+AddPairStressTestBox2D400/15             1178649 ns    1178236 ns        597
+AddPairStressTestBox2D400/16            22055256 ns   22052233 ns         30
+AddPairStressTestBox2D400/17            57269872 ns   57252900 ns         10
+AddPairStressTestBox2D400/18           106326260 ns  106310143 ns          7
+AddPairStressTestBox2D400/19            91117641 ns   91115875 ns          8
+AddPairStressTestBox2D400/20            51121647 ns   51112286 ns         14
+AddPairStressTestBox2D400/30             5493215 ns    5492070 ns        128
+TilesRestComboGroundPlayRho/12          22889731 ns   22889759 ns         29
+TilesRestComboGroundPlayRho/20         122340526 ns  122334667 ns          6
+TilesRestComboGroundPlayRho/36        1418653021 ns 1417721000 ns          1
+TilesRestOneGroundPlayRho/12            16751644 ns   16751650 ns         40
+TilesRestOneGroundPlayRho/20           100691677 ns  100665167 ns          6
+TilesRestOneGroundPlayRho/36          1195594385 ns 1195193000 ns          1
+TilesRestComboGroundBox2D/12            18891740 ns   18889556 ns         36
+TilesRestComboGroundBox2D/20           116972423 ns  116960000 ns          5
+TilesRestComboGroundBox2D/36          1329953352 ns 1329579000 ns          1
+TilesRestOneGroundBox2D/12              16681913 ns   16677878 ns         41
+TilesRestOneGroundBox2D/20             112955151 ns  112930667 ns          6
+TilesRestOneGroundBox2D/36            1445217889 ns 1444923000 ns          1
+Program ended with exit code: 0
+```
+I'm elated to find PlayRho often faster than Box2D and in tests I'd expect PlayRho to be faster in. These numbers are making more sense to me and I believe are more valid than the previously posted numbers.
+
 ## Data from commit [00991d1ec](https://github.com/louis-langholtz/PlayRho/commit/00991d1ecce7a8fcb8a39d8c87d0dac25f51c891):
 
 Here's a run built with `BENCHMARK_BOX2D` defined using Box2D 2.4.1...
